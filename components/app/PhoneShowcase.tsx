@@ -3,7 +3,7 @@
 import { AnimatePresence, m } from "framer-motion";
 import { useEffect, useState } from "react";
 import type { Screen } from "@/lib/apps";
-import { PhoneFrame, ScreenMock, type ScreenTheme } from "./ScreenMock";
+import { PhoneFrame, PosterCard, ScreenMock, type ScreenTheme } from "./ScreenMock";
 
 // Hero phone that auto-cycles through the app's screens.
 export default function PhoneShowcase({ screens, theme, name, icon }: { screens: Screen[]; theme: ScreenTheme; name: string; icon: string }) {
@@ -21,6 +21,21 @@ export default function PhoneShowcase({ screens, theme, name, icon }: { screens:
       className="relative mx-auto w-[240px] sm:w-[270px]"
     >
       <m.div animate={{ y: [0, -14, 0] }} transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}>
+        {screens[i]?.poster ? (
+          <div className="relative">
+            <AnimatePresence mode="popLayout" initial={false}>
+              <m.div
+                key={i}
+                initial={{ opacity: 0, x: 40 }}
+                animate={{ opacity: 1, x: 0 }}
+                exit={{ opacity: 0, x: -40 }}
+                transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
+              >
+                <PosterCard screen={screens[i]} eager={i === 0} />
+              </m.div>
+            </AnimatePresence>
+          </div>
+        ) : (
         <PhoneFrame>
           <AnimatePresence mode="popLayout">
             <m.div
@@ -35,6 +50,7 @@ export default function PhoneShowcase({ screens, theme, name, icon }: { screens:
             </m.div>
           </AnimatePresence>
         </PhoneFrame>
+        )}
       </m.div>
       <div className="mt-5 flex justify-center gap-1.5">
         {screens.map((_, n) => (

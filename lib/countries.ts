@@ -36,7 +36,7 @@ export const countries: Country[] = [
     name: "United States",
     flag: "🇺🇸",
     color: "#1d4ed8",
-    title: "US Citizenship Practice Test 2026: Free Civics Test",
+    title: "US Citizenship Practice Test 2027: Free Civics Test",
     description: "Free US citizenship practice: civics mock test, readiness check and practice by topic for your naturalization interview. No sign-up.",
     intro:
       "Getting ready for your naturalization interview? Practise the civics questions for free, check how ready you are, and learn what happens on the day. Plus free practice for CompTIA certifications, popular with US employers.",
@@ -52,7 +52,7 @@ export const countries: Country[] = [
     name: "Canada",
     flag: "🇨🇦",
     color: "#d52b1e",
-    title: "Canadian Citizenship Practice Test 2026 (Free)",
+    title: "Canadian Citizenship Practice Test 2027 (Free)",
     description: "Free Canadian citizenship practice test: 20 questions in the real format, a readiness check and practice by topic from Discover Canada.",
     intro:
       "Preparing to become a Canadian citizen? Practise for the citizenship test for free with questions based on Discover Canada, the official study guide, and find out how close you are to passing.",
@@ -68,7 +68,7 @@ export const countries: Country[] = [
     name: "Australia",
     flag: "🇦🇺",
     color: "#012169",
-    title: "Australian Citizenship Practice Test 2026 (Free)",
+    title: "Australian Citizenship Practice Test 2027 (Free)",
     description: "Free Australian citizenship practice test: 20 questions in the real format, including values questions, plus a readiness check and topic practice.",
     intro:
       "Applying for Australian citizenship? Practise for the test for free with questions based on Our Common Bond, and make sure you're confident on the five values questions you must get right.",
@@ -84,7 +84,7 @@ export const countries: Country[] = [
     name: "Germany",
     flag: "🇩🇪",
     color: "#dd0000",
-    title: "Einbürgerungstest Practice 2026: Free German Test",
+    title: "Einbürgerungstest Practice 2027: Free German Test",
     description: "Free Einbürgerungstest practice: a 33-question mock test in the real format, a readiness check and practice by topic. Auf Deutsch verfügbar.",
     intro:
       "Applying for German citizenship? Practise for the Einbürgerungstest for free with a mock test in the real format: 33 questions, 60 minutes and 17 to pass. Every question comes from the official catalogue.",
@@ -101,7 +101,7 @@ export const countries: Country[] = [
     name: "Denmark",
     flag: "🇩🇰",
     color: "#c60c30",
-    title: "Danish Citizenship Test Practice 2026 (Free)",
+    title: "Danish Citizenship Test Practice 2027 (Free)",
     description: "Free practice for the Danish citizenship test (Indfødsretsprøven): mock test, readiness check and practice by topic. På dansk også.",
     intro:
       "Applying for Danish citizenship? Practise for Indfødsretsprøven for free, covering Danish society, culture, history and values, and see how ready you are before the next test date.",
@@ -118,7 +118,7 @@ export const countries: Country[] = [
     name: "Netherlands",
     flag: "🇳🇱",
     color: "#ae1c28",
-    title: "KNM Exam Practice 2026: Free Inburgering Test",
+    title: "KNM Exam Practice 2027: Free Inburgering Test",
     description: "Free KNM practice for the Dutch civic integration (inburgering) exam: mock test, readiness check and practice by topic. Ook in het Nederlands.",
     intro:
       "Doing your civic integration in the Netherlands? Practise for the KNM exam (Kennis van de Nederlandse Maatschappij) for free, covering work, healthcare, housing, education and Dutch history.",

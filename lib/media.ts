@@ -12,8 +12,21 @@ export function screensFor(app: App): Screen[] {
   if (!fs.existsSync(dir)) return app.screens;
   const files = fs.readdirSync(dir).filter((f) => IMG.test(f)).sort();
   if (!files.length) return app.screens;
+  // Optional captions.json: { poster?: boolean, captions?: string[] } (see public/screenshots/README.md).
+  let meta: { poster?: boolean; captions?: string[] } = {};
+  const metaFile = path.join(dir, "captions.json");
+  if (fs.existsSync(metaFile)) {
+    try {
+      meta = JSON.parse(fs.readFileSync(metaFile, "utf-8"));
+    } catch {
+      meta = {};
+    }
+  }
   // Keep the illustrated captions where we have them; extra screenshots get a generic caption.
-  return files.map((f, i) => ({ ...(app.screens[i] ?? { kind: "list", caption: app.shortName }), src: `/screenshots/${app.slug}/${f}` }));
+  return files.map((f, i) => {
+    const base = app.screens[i] ?? { kind: "list" as const, caption: app.shortName };
+    return { ...base, caption: meta.captions?.[i] ?? base.caption, poster: !!meta.poster, src: `/screenshots/${app.slug}/${f}` };
+  });
 }
 
 export function reviewsFor(app: App): Review[] {

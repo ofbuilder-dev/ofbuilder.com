@@ -26,7 +26,8 @@ export type ScreenKind =
 
 export type Feature = { icon: string; title: string; body: string };
 export type Step = { title: string; body: string };
-export type Screen = { caption: string; kind: ScreenKind; src?: string };
+// poster: src is a finished store graphic (9:16, own headline and phone), shown without a phone frame.
+export type Screen = { caption: string; kind: ScreenKind; src?: string; poster?: boolean };
 export type Faq = { q: string; a: string };
 export type Review = { name: string; text: string; rating: number };
 export type Stat = { value: string; label: string };
@@ -56,7 +57,7 @@ export type App = {
   howItWorks: Step[];
   screens: Screen[];
   video?: { src: string; poster: string; caption: string; uploaded: string; seconds: number }; // short trailer shown under the screens; uploaded is a full ISO 8601 date-time with time zone
-  pricing: { free: string[]; pro: string[]; proPrice?: string };
+  pricing: { free: string[]; pro: string[]; proPrice?: string; allFree?: boolean }; // allFree: no Pro tier at all
   faq: Faq[];
   reviews: Review[];
   privacyUrl: string;
@@ -242,6 +243,19 @@ type CitizenInput = {
   playId: string;
   stats: Stat[];
   extraFaq?: Faq;
+  free?: boolean; // everything unlocked, no purchase (Canada)
+};
+
+const CITIZEN_PRICING_PAID = {
+  free: ["Free to download", "50 practice questions", "3 mock tests", "Progress tracking"],
+  pro: ["The full question bank", "Unlimited mock tests", "The full study guide", "Spaced repetition & pass predictor", "Audio mode"],
+  proPrice: "One payment, no subscription",
+};
+
+const CITIZEN_PRICING_FREE = {
+  free: ["Every practice question", "Every mock test", "The full study guide", "Spaced repetition & pass predictor", "No ads, no purchases, no subscription"],
+  pro: [],
+  allFree: true,
 };
 
 function citizenship(c: CitizenInput): App {
@@ -263,10 +277,12 @@ function citizenship(c: CitizenInput): App {
     features: [
       { icon: "ListChecks", title: "Official-style question bank", body: `Questions that cover every chapter of ${c.handbook}, written in plain, clear language.` },
       { icon: "Timer", title: "Timed mock exams", body: "Full mock tests with a real-exam timer and pass mark, so nothing on test day surprises you." },
-      { icon: "BookOpen", title: "Study by topic", body: "Focus on history, government, values or daily life, and master one area at a time." },
-      { icon: "RotateCcw", title: "Mistakes review", body: "Every wrong answer is saved to a review list with an explanation, so you fix it for good." },
+      { icon: "BookOpen", title: "A full study guide", body: `Every chapter of ${c.handbook} explained in plain language, linked from each answer.` },
+      { icon: "RotateCcw", title: "Spaced repetition", body: "The questions you get wrong come back until you know them, so you fix weak spots for good." },
       { icon: "TrendingUp", title: "Readiness score", body: "A live score that tells you when you are consistently scoring above the pass mark." },
-      { icon: "WifiOff", title: "Works offline", body: "Study on the bus, at work or abroad. You don't need an internet connection." },
+      c.free
+        ? { icon: "BadgeCheck", title: "Completely free", body: "Every question, mock test and study guide chapter is unlocked. No ads, no purchases." }
+        : { icon: "BadgeCheck", title: "One payment, no subscription", body: "Start free. Unlock everything once and keep it, with no ads and no weekly fees." },
     ],
     howItWorks: [
       { title: "Learn the topics", body: "Work through short topic sets with an explanation after every answer." },
@@ -279,10 +295,7 @@ function citizenship(c: CitizenInput): App {
       { caption: "Your readiness score", kind: "progress" },
       { caption: "Chapters at a glance", kind: "list" },
     ],
-    pricing: {
-      free: ["Free to download", "Sample questions in every topic", "Progress tracking"],
-      pro: ["Full question bank", "Unlimited mock exams", "Mistakes review & readiness score", "No ads"],
-    },
+    pricing: c.free ? CITIZEN_PRICING_FREE : CITIZEN_PRICING_PAID,
     faq: [
       { q: `Is this the official ${c.test}?`, a: `No. ${c.shortName} is an independent study app and is not affiliated with any government. Its questions are written to match the topics and format of the official test.` },
       { q: "Do I need an internet connection?", a: "No. After you install it, everything works offline." },
@@ -428,29 +441,30 @@ function cert(c: CertInput): App {
 export const apps: App[] = [
   // Citizenship
   citizenship({
-    slug: "life-in-the-uk", name: "Life in the UK Test 2026", shortName: "Life in the UK Test",
+    slug: "life-in-the-uk", name: "Life in the UK Test 2027", shortName: "Life in the UK Test",
     country: "United Kingdom", test: "Life in the UK test", handbook: "the official handbook",
     flag: ["#012169", "#c8102e", "#ffffff"],
     playId: "com.ofbuilder.lifeuk",
     tagline: "Pass the Life in the UK test first time.",
-    stats: [{ value: "24", label: "questions in the real test" }, { value: "45 min", label: "time limit" }, { value: "75%", label: "pass mark" }],
+    stats: [{ value: "500", label: "practice questions" }, { value: "24", label: "question mock tests, 45 min" }, { value: "18", label: "correct answers to pass" }],
   }),
   citizenship({
-    slug: "us-citizenship", name: "US Citizenship Test 2026 Prep", shortName: "US Citizenship Test",
+    slug: "us-citizenship", name: "US Citizenship Test 2027 Prep", shortName: "US Citizenship Test",
     country: "United States", test: "USCIS naturalization civics test", handbook: "the USCIS civics questions",
     flag: ["#3c3b6e", "#b22234", "#ffffff"],
     playId: "com.ofbuilder.uscitizenship",
-    tagline: "Ace the USCIS civics test with confidence.",
-    stats: [{ value: "Civics", label: "full topic coverage" }, { value: "Mock", label: "interview-style practice" }, { value: "Offline", label: "study anywhere" }],
-    extraFaq: { q: "Does it cover the latest civics test?", a: "The question set follows the current USCIS civics test. Always check uscis.gov for the version that applies to your application date." },
+    tagline: "Ace the 2025 civics test with confidence.",
+    stats: [{ value: "128", label: "civics questions of the 2025 test" }, { value: "20", label: "question mock interviews" }, { value: "12", label: "correct answers to pass" }],
+    extraFaq: { q: "Does it cover the 2025 civics test?", a: "Yes. It has all 128 questions of the 2025 civics test, with the 65/20 questions marked, plus the 2008 test questions for people who filed before 20 October 2025. Always check uscis.gov for the version that applies to you." },
   }),
   citizenship({
-    slug: "canadian-citizenship", name: "Canadian Citizenship Test 2026", shortName: "Canadian Citizenship Test",
+    slug: "canadian-citizenship", name: "Canadian Citizenship Test 2027", shortName: "Canadian Citizenship Test",
     country: "Canada", test: "Canadian citizenship test", handbook: "Discover Canada",
     flag: ["#d52b1e", "#ffffff", "#d52b1e"],
     playId: "com.ofbuilder.cacitizenship",
     tagline: "Discover Canada, then pass with ease.",
-    stats: [{ value: "20", label: "questions in the real test" }, { value: "45 min", label: "time limit" }, { value: "75%", label: "pass mark" }],
+    stats: [{ value: "340+", label: "practice questions" }, { value: "20", label: "question mock tests, 30 min" }, { value: "Free", label: "everything unlocked" }],
+    free: true,
   }),
   citizenship({
     slug: "australian-citizenship", name: "Australian Citizenship Test", shortName: "Australian Citizenship Test",
@@ -458,25 +472,26 @@ export const apps: App[] = [
     flag: ["#012169", "#e4002b", "#ffffff"],
     playId: "com.ofbuilder.auscitizenship",
     tagline: "Learn Our Common Bond and pass with confidence.",
-    stats: [{ value: "20", label: "questions in the real test" }, { value: "45 min", label: "time limit" }, { value: "75%", label: "pass mark" }],
-    extraFaq: { q: "What about the values questions?", a: "The app gives Australian values extra practice, because you must answer every values question correctly to pass." },
+    stats: [{ value: "350+", label: "practice questions" }, { value: "20", label: "question mock tests, 45 min" }, { value: "5/5", label: "values questions, like the real test" }],
+    extraFaq: { q: "What about the values questions?", a: "Every mock test has 5 values questions and you only pass if all 5 are right, exactly like the real test." },
   }),
   citizenship({
-    slug: "german-citizenship", name: "German Citizenship Test 2026", shortName: "Einbürgerungstest",
+    slug: "german-citizenship", name: "German Citizenship Test 2027", shortName: "Einbürgerungstest",
     country: "Germany", test: "Einbürgerungstest (Leben in Deutschland)", handbook: "the official question catalogue",
     flag: ["#000000", "#dd0000", "#ffce00"],
     playId: "com.ofbuilder.einburgerungstest",
     tagline: "Leben in Deutschland, made simple.",
-    stats: [{ value: "33", label: "questions in the real test" }, { value: "60 min", label: "time limit" }, { value: "17", label: "correct answers to pass" }],
-    extraFaq: { q: "Are the state-specific questions included?", a: "Yes. Choose your federal state and you'll practise its questions alongside the general catalogue." },
+    stats: [{ value: "460", label: "catalogue questions, all 16 states" }, { value: "33", label: "question mock tests, 60 min" }, { value: "17", label: "correct answers to pass" }],
+    extraFaq: { q: "Are the state-specific questions included?", a: "Yes. All 460 catalogue questions are in the app: 300 general and 10 for each of the 16 federal states, including every picture question. Every question can also be shown in English." },
   }),
   citizenship({
-    slug: "danish-citizenship", name: "Danish Citizenship Test 2026", shortName: "Danish Citizenship Test",
+    slug: "danish-citizenship", name: "Danish Citizenship Test 2027", shortName: "Danish Citizenship Test",
     country: "Denmark", test: "Danish citizenship test (Indfødsretsprøven)", handbook: "the official learning material",
     flag: ["#c8102e", "#ffffff", "#c8102e"],
     playId: "com.ofbuilder.dkindfodsret",
     tagline: "Prepare for Indfødsretsprøven the smart way.",
-    stats: [{ value: "Topics", label: "history, society & culture" }, { value: "Mock", label: "timed exam practice" }, { value: "Offline", label: "study anywhere" }],
+    stats: [{ value: "200+", label: "practice questions, Danish & English" }, { value: "45", label: "question mock tests, 45 min" }, { value: "36", label: "correct answers to pass" }],
+    extraFaq: { q: "Is it updated for the latest learning material?", a: "Yes. The questions and study guide follow the August 2026 edition of the learning material, used for the winter 2026 and summer 2027 tests." },
   }),
   citizenship({
     slug: "knm-inburgering", name: "KNM Inburgering Exam Practice", shortName: "KNM Inburgering",
@@ -484,7 +499,7 @@ export const apps: App[] = [
     flag: ["#ae1c28", "#ffffff", "#21468b"],
     playId: "com.ofbuilder.nlinburgering",
     tagline: "Know Dutch society. Pass your KNM exam.",
-    stats: [{ value: "8", label: "KNM themes covered" }, { value: "Mock", label: "exam simulator" }, { value: "Offline", label: "study anywhere" }],
+    stats: [{ value: "290+", label: "practice questions, Dutch & English" }, { value: "8", label: "KNM themes covered" }, { value: "45 min", label: "timed practice exams" }],
   }),
 
   // Driving theory

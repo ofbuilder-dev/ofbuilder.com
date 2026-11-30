@@ -32,9 +32,9 @@ export const local: Record<string, Record<string, LocalPage>> = {
   "german-citizenship": {
     de: {
       lang: "de",
-      title: "Einbürgerungstest 2026 üben: Kostenloser Probetest & App",
+      title: "Einbürgerungstest 2027 üben: Kostenloser Probetest & App",
       description: "Bereite dich auf den Einbürgerungstest vor: 33 Fragen, 60 Minuten, 17 richtige Antworten zum Bestehen. Kostenloser Online-Probetest und App.",
-      h1: "Einbürgerungstest 2026 sicher bestehen",
+      h1: "Einbürgerungstest 2027 sicher bestehen",
       intro: "Übe die Fragen aus dem offiziellen Fragenkatalog, mache realistische Probetests und sieh genau, wann du bereit bist. Kostenlos im Browser oder offline in der App.",
       facts: [
         ["Fragen", "33 (30 allgemein + 3 zu deinem Bundesland)"],
@@ -63,7 +63,7 @@ export const local: Record<string, Record<string, LocalPage>> = {
         { q: "Ist die App offiziell?", a: "Nein. Die App ist eine unabhängige Lernhilfe und nicht mit dem BAMF verbunden." },
       ],
       mock: {
-        title: "Einbürgerungstest Probetest 2026: Kostenlos online üben",
+        title: "Einbürgerungstest Probetest 2027: Kostenlos online üben",
         description: "Kostenloser Einbürgerungstest-Probetest: 33 Fragen, 60 Minuten, 17 richtige zum Bestehen. Sofort Ergebnis und Erklärungen, ohne Anmeldung.",
         eyebrow: "Kostenloser Probetest",
         h1: "Einbürgerungstest Probetest",
@@ -80,7 +80,7 @@ export const local: Record<string, Record<string, LocalPage>> = {
   "danish-citizenship": {
     da: {
       lang: "da",
-      title: "Indfødsretsprøven 2026: Gratis prøvetest og app",
+      title: "Indfødsretsprøven 2027: Gratis prøvetest og app",
       description: "Forbered dig til indfødsretsprøven med øvespørgsmål om dansk samfund, kultur, historie og værdier. Gratis prøvetest online og app til Android.",
       h1: "Bestå indfødsretsprøven",
       intro: "Øv spørgsmål om dansk samfund, kultur, historie og værdier. Tag prøvetests og se præcis, hvornår du er klar. Gratis i browseren eller offline i appen.",
@@ -110,7 +110,7 @@ export const local: Record<string, Record<string, LocalPage>> = {
         { q: "Er appen officiel?", a: "Nej. Appen er et uafhængigt studieværktøj og er ikke tilknyttet de danske myndigheder." },
       ],
       mock: {
-        title: "Indfødsretsprøven prøvetest 2026: Gratis online",
+        title: "Indfødsretsprøven prøvetest 2027: Gratis online",
         description: "Gratis prøvetest til indfødsretsprøven: øv spørgsmål om dansk samfund, kultur, historie og værdier. Få dit resultat og forklaringer med det samme.",
         eyebrow: "Gratis prøvetest",
         h1: "Prøvetest til indfødsretsprøven",
@@ -127,7 +127,7 @@ export const local: Record<string, Record<string, LocalPage>> = {
   "knm-inburgering": {
     nl: {
       lang: "nl",
-      title: "KNM-examen 2026 oefenen: gratis proefexamen en app",
+      title: "KNM-examen 2027 oefenen: gratis proefexamen en app",
       description: "Oefen voor het KNM-examen (Kennis van de Nederlandse Maatschappij) met vragen over werk, zorg, wonen, onderwijs en geschiedenis. Gratis proefexamen online.",
       h1: "Slaag voor je KNM-examen",
       intro: "Oefen vragen over werk, zorg, wonen, onderwijs, geschiedenis en Nederlandse normen en waarden. Doe proefexamens en zie precies wanneer je klaar bent. Gratis in je browser of offline in de app.",
@@ -157,7 +157,7 @@ export const local: Record<string, Record<string, LocalPage>> = {
         { q: "Is de app officieel?", a: "Nee. De app is een onafhankelijk hulpmiddel en is niet verbonden aan DUO." },
       ],
       mock: {
-        title: "KNM proefexamen 2026: Gratis online oefenen",
+        title: "KNM proefexamen 2027: Gratis online oefenen",
         description: "Gratis KNM-proefexamen voor je inburgering: oefen vragen over werk, zorg, wonen, onderwijs en geschiedenis. Direct je score en uitleg.",
         eyebrow: "Gratis proefexamen",
         h1: "KNM proefexamen",

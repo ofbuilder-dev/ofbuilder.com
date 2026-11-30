@@ -16,9 +16,9 @@ const play = "Free to download on Google Play.";
 export const appSeo: Record<string, AppSeo> = {
   // ── Citizenship ────────────────────────────────────────────────────────
   "life-in-the-uk": {
-    title: "Life in the UK Test 2026 Practice App: Free Mock Tests",
-    description: "Practise for the Life in the UK test 2026 with handbook-based questions, timed mock tests and a readiness score. Study offline. " + play,
-    keywords: ["life in the uk test", "life in the uk test 2026", "life in the uk practice test", "life in the uk mock test", "life in the uk test app", "british citizenship test", "life in the uk handbook questions", "ILR test", "settlement test uk"],
+    title: "Life in the UK Test 2027 Practice App: Free Mock Tests",
+    description: "Practise for the Life in the UK test 2027 with handbook-based questions, timed mock tests and a readiness score. Study offline. " + play,
+    keywords: ["life in the uk test", "life in the uk test 2027", "life in the uk test 2026", "life in the uk practice test", "life in the uk mock test", "life in the uk test app", "british citizenship test", "life in the uk handbook questions", "ILR test", "settlement test uk"],
     heading: "The Life in the UK test practice app that gets you test-ready",
     intro: "Preparing for British citizenship or indefinite leave to remain (ILR)? Our Life in the UK test app covers every chapter of the official handbook with practice questions, full mock tests that match the real 24-question, 45-minute format, and a readiness score that shows when you're consistently above the 75% pass mark.",
     faq: [
@@ -27,9 +27,9 @@ export const appSeo: Record<string, AppSeo> = {
     ],
   },
   "us-citizenship": {
-    title: "US Citizenship Test 2026 Prep: USCIS Civics Practice App",
+    title: "US Citizenship Test 2027 Prep: USCIS Civics Practice App",
     description: "Prepare for the USCIS naturalization civics test with practice questions, interview-style mock tests and progress tracking. Works offline.",
-    keywords: ["us citizenship test", "us citizenship test 2026", "uscis civics test", "naturalization test practice", "citizenship test questions", "us citizenship test app", "civics test practice", "n-400 interview prep"],
+    keywords: ["us citizenship test", "us citizenship test 2027", "us citizenship test 2026", "uscis civics test", "naturalization test practice", "citizenship test questions", "us citizenship test app", "civics test practice", "n-400 interview prep"],
     heading: "Practise the USCIS civics test the smart way",
     intro: "Getting ready for your naturalization interview? This US citizenship test app helps you learn the USCIS civics questions on American government, history and geography, then rehearse with mock tests so you can walk into your interview confident.",
     faq: [
@@ -38,9 +38,9 @@ export const appSeo: Record<string, AppSeo> = {
     ],
   },
   "canadian-citizenship": {
-    title: "Canadian Citizenship Test 2026: Discover Canada Practice",
+    title: "Canadian Citizenship Test 2027: Discover Canada Practice",
     description: "Pass the Canadian citizenship test with Discover Canada practice questions, timed mock exams and topic quizzes. Study offline. " + play,
-    keywords: ["canadian citizenship test", "canadian citizenship test 2026", "discover canada practice test", "canada citizenship test questions", "citizenship test canada practice", "canadian citizenship test app", "discover canada study guide"],
+    keywords: ["canadian citizenship test", "canadian citizenship test 2027", "canadian citizenship test 2026", "discover canada practice test", "canada citizenship test questions", "citizenship test canada practice", "canadian citizenship test app", "discover canada study guide"],
     heading: "Your Discover Canada study guide and practice test, in one app",
     intro: "The Canadian citizenship test is based on the Discover Canada study guide. This app turns every chapter, from Canadian history and government to symbols and regions, into practice questions, then lets you sit timed mock tests until you're passing comfortably.",
     faq: [
@@ -49,9 +49,9 @@ export const appSeo: Record<string, AppSeo> = {
     ],
   },
   "australian-citizenship": {
-    title: "Australian Citizenship Test 2026: Our Common Bond Practice",
+    title: "Australian Citizenship Test 2027: Our Common Bond Practice",
     description: "Practise for the Australian citizenship test with Our Common Bond questions, Australian values practice and timed mock tests. " + play,
-    keywords: ["australian citizenship test", "australian citizenship test 2026", "our common bond practice test", "australian citizenship practice test", "australian values questions", "australian citizenship test app", "citizenship test australia"],
+    keywords: ["australian citizenship test", "australian citizenship test 2027", "australian citizenship test 2026", "our common bond practice test", "australian citizenship practice test", "australian values questions", "australian citizenship test app", "citizenship test australia"],
     heading: "Study Our Common Bond and pass the Australian citizenship test",
     intro: "Our Australian citizenship test app covers the official Our Common Bond resource: Australia and its people, democratic beliefs, rights and liberties, government and the law, and Australian values. It gives the values questions extra practice, because you must get every one of them right.",
     faq: [
@@ -60,9 +60,9 @@ export const appSeo: Record<string, AppSeo> = {
     ],
   },
   "german-citizenship": {
-    title: "Einbürgerungstest 2026: Leben in Deutschland Practice App",
+    title: "Einbürgerungstest 2027: Leben in Deutschland Practice App",
     description: "Prepare for the Einbürgerungstest (Leben in Deutschland) with the official question catalogue, state questions and timed mock tests.",
-    keywords: ["einbürgerungstest", "einbürgerungstest 2026", "leben in deutschland test", "german citizenship test", "einbürgerungstest fragen", "einbürgerungstest app", "310 fragen", "german naturalisation test"],
+    keywords: ["einbürgerungstest", "einbürgerungstest 2027", "einbürgerungstest 2026", "leben in deutschland test", "german citizenship test", "einbürgerungstest fragen", "einbürgerungstest app", "460 fragen", "310 fragen", "german naturalisation test"],
     heading: "Pass the Einbürgerungstest with confidence",
     intro: "Applying for German citizenship? Our Einbürgerungstest app helps you practise the Leben in Deutschland question catalogue, including the questions for your federal state, and lets you sit realistic mock tests with the real 33-question format.",
     faq: [
@@ -71,7 +71,7 @@ export const appSeo: Record<string, AppSeo> = {
     ],
   },
   "danish-citizenship": {
-    title: "Danish Citizenship Test 2026: Indfødsretsprøven Practice",
+    title: "Danish Citizenship Test 2027: Indfødsretsprøven Practice",
     description: "Practise for Indfødsretsprøven, the Danish citizenship test, with questions on Danish history, society and culture, plus timed mock exams.",
     keywords: ["danish citizenship test", "indfødsretsprøven", "indfødsretsprøve", "denmark citizenship test", "danish citizenship test practice", "indfødsretsprøven spørgsmål", "danish citizenship test app"],
     heading: "Get ready for Indfødsretsprøven",
@@ -82,7 +82,7 @@ export const appSeo: Record<string, AppSeo> = {
     ],
   },
   "knm-inburgering": {
-    title: "KNM Exam Practice 2026: Inburgering Test Questions",
+    title: "KNM Exam Practice 2027: Inburgering Test Questions",
     description: "Prepare for the KNM (Kennis van de Nederlandse Maatschappij) inburgering exam with practice questions on all 8 themes and mock exams.",
     keywords: ["knm exam", "knm examen oefenen", "inburgering exam", "kennis van de nederlandse maatschappij", "knm practice test", "inburgeringsexamen knm", "dutch integration exam", "knm test questions"],
     heading: "Practise the KNM inburgering exam on every theme",

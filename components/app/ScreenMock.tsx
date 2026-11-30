@@ -168,6 +168,15 @@ export function ScreenMock({ screen, theme, name, icon }: { screen: Screen; them
   );
 }
 
+// A finished store graphic (Screen.poster): it already has its own phone mockup, so no frame.
+export function PosterCard({ screen, eager = false }: { screen: Screen; eager?: boolean }) {
+  return (
+    <div className="relative aspect-[9/16] w-full overflow-hidden rounded-[1.75rem] bg-white shadow-[0_40px_80px_-20px_rgba(15,15,26,0.45)] ring-1 ring-black/10">
+      <img src={screen.src} alt={screen.caption} width={720} height={1280} loading={eager ? "eager" : "lazy"} decoding="async" className="h-full w-full object-cover" />
+    </div>
+  );
+}
+
 export function PhoneFrame({ children, className = "" }: { children: React.ReactNode; className?: string }) {
   return (
     <div className={`relative aspect-[9/19.5] w-full rounded-[2.6rem] bg-[#111] p-[0.55rem] shadow-[0_40px_80px_-20px_rgba(15,15,26,0.55)] ring-1 ring-black/40 ${className}`}>

@@ -3,7 +3,7 @@
 import { m } from "framer-motion";
 import { useEffect, useRef, useState } from "react";
 import type { Screen } from "@/lib/apps";
-import { PhoneFrame, ScreenMock, type ScreenTheme } from "./ScreenMock";
+import { PhoneFrame, PosterCard, ScreenMock, type ScreenTheme } from "./ScreenMock";
 
 // Draggable horizontal screenshot gallery.
 export default function Gallery({ screens, theme, name, icon }: { screens: Screen[]; theme: ScreenTheme; name: string; icon: string }) {
@@ -33,9 +33,13 @@ export default function Gallery({ screens, theme, name, icon }: { screens: Scree
             whileHover={{ y: -12, rotate: 0 }}
             className="w-[220px] shrink-0 sm:w-[250px]"
           >
-            <PhoneFrame>
-              <ScreenMock screen={s} theme={theme} name={name} icon={icon} />
-            </PhoneFrame>
+            {s.poster ? (
+              <PosterCard screen={s} />
+            ) : (
+              <PhoneFrame>
+                <ScreenMock screen={s} theme={theme} name={name} icon={icon} />
+              </PhoneFrame>
+            )}
             <figcaption className="mt-4 text-center text-sm font-semibold">{s.caption}</figcaption>
           </m.figure>
         ))}

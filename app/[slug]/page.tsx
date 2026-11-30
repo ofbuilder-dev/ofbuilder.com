@@ -350,12 +350,14 @@ export default async function AppPage({ params }: { params: Promise<{ slug: stri
         <div className="mx-auto max-w-4xl">
           <Reveal className="text-center">
             <Eyebrow color={primary}>Pricing</Eyebrow>
-            <h2 className="font-display mt-3 text-4xl font-extrabold sm:text-5xl">Start free. Upgrade if you love it.</h2>
+            <h2 className="font-display mt-3 text-4xl font-extrabold sm:text-5xl">
+              {app.pricing.allFree ? "Free. Everything unlocked." : "Start free. Upgrade if you love it."}
+            </h2>
           </Reveal>
-          <div className="mt-14 grid gap-5 md:grid-cols-2">
+          <div className={`mt-14 grid gap-5 ${app.pricing.allFree ? "mx-auto max-w-md" : "md:grid-cols-2"}`}>
             <Reveal>
               <div className="h-full rounded-[2rem] bg-white p-8 ring-1 ring-black/5">
-                <h3 className="text-lg font-bold">Free</h3>
+                <h3 className="text-lg font-bold">{app.pricing.allFree ? "Everything" : "Free"}</h3>
                 <p className="font-display mt-2 text-5xl font-extrabold">$0</p>
                 <ul className="mt-6 space-y-3">
                   {app.pricing.free.map((f) => (
@@ -369,6 +371,7 @@ export default async function AppPage({ params }: { params: Promise<{ slug: stri
                 </div>
               </div>
             </Reveal>
+            {!app.pricing.allFree && (
             <Reveal delay={0.1}>
               <div className="relative h-full overflow-hidden rounded-[2rem] p-8 text-white shadow-2xl" style={{ background: `linear-gradient(140deg, ${primary}, ${secondary})` }}>
                 <div aria-hidden className="dot-grid absolute inset-0 opacity-20" />
@@ -385,6 +388,7 @@ export default async function AppPage({ params }: { params: Promise<{ slug: stri
                 <p className="relative mt-8 text-sm text-white/80">Upgrade any time from inside the app. Current prices are shown on Google Play.</p>
               </div>
             </Reveal>
+            )}
           </div>
         </div>
       </section>
