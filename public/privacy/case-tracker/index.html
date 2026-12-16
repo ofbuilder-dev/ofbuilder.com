@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0B1B4D">
+<title>Privacy Policy &ndash; Case Tracker</title>
+<meta name="description" content="Privacy policy for Case Tracker for USCIS by OfBuilder: no account, no ads, no tracking.">
+<link rel="canonical" href="https://ofbuilder.com/privacy/case-tracker/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #0B1220; --ink-2: #1A2036; --lime: #C6F432; --lime-deep: #4D7C0F;
+    --bg: #F4F6FB; --surface: #FFFFFF; --text: #0B1220; --muted: #5B6478;
+    --line: #E2E8F0; --soft: #EEF2F8; --ok: #16A34A; --ok-soft: #DCFCE7;
+    --radius: 22px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #070B14; --surface: #10172A; --text: #F1F5F9; --muted: #A3ABBD;
+      --line: #23304A; --soft: #172036; --ok: #4ADE80; --ok-soft: #12321F;
+      --lime-deep: #C6F432;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.65 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif; }
+  a { color: inherit; text-decoration-color: var(--lime-deep); text-underline-offset: 3px; }
+  a:hover { text-decoration-thickness: 2px; }
+  code { font: 500 12.5px/1.4 ui-monospace, 'SFMono-Regular', Consolas, monospace; color: var(--muted); }
+
+  .hero { background: var(--ink); color: #fff; position: relative; overflow: hidden;
+    padding: 64px 24px 120px; }
+  .hero::before { content: ""; position: absolute; width: 520px; height: 520px; right: -160px; top: -220px;
+    border-radius: 50%; border: 70px solid var(--glow); opacity: .14; }
+  .hero::after { content: ""; position: absolute; width: 220px; height: 220px; left: -80px; bottom: -120px;
+    border-radius: 50%; background: var(--glow); opacity: .9; }
+  .hero-in { max-width: 880px; margin: 0 auto; position: relative; z-index: 1; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; letter-spacing: .2px; }
+  .brand b { width: 34px; height: 34px; border-radius: 11px; background: var(--glow); color: var(--ink);
+    display: grid; place-items: center; font-size: 17px; }
+  .chip { display: inline-block; margin-top: 40px; background: var(--glow); color: var(--ink);
+    font-size: 12px; font-weight: 800; letter-spacing: .8px; padding: 6px 12px; border-radius: 999px; }
+  h1 { font-size: clamp(36px, 6vw, 56px); line-height: 1.04; letter-spacing: -1.5px; margin: 14px 0 14px; font-weight: 800; }
+  .lead { font-size: 18px; color: #B9C2D6; max-width: 640px; margin: 0; }
+  .lead strong { color: #fff; }
+  .meta { margin-top: 22px; font-size: 14px; color: #9AA3B8; display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; }
+  .dots { display: inline-flex; gap: 5px; }
+  .dots i { width: 10px; height: 10px; border-radius: 50%; display: block; box-shadow: 0 0 0 2px var(--ink); }
+
+  main { max-width: 880px; margin: -72px auto 0; padding: 0 20px 60px; position: relative; z-index: 2; }
+  .glance { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .glance div { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 20px; box-shadow: 0 18px 40px rgba(11,18,32,.08); }
+  .glance b { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 13px;
+    background: var(--ink); color: var(--glow); font-size: 18px; margin-bottom: 12px; }
+  .glance strong { display: block; font-size: 16px; }
+  .glance span { font-size: 14px; color: var(--muted); }
+
+  nav.toc { margin: 28px 0 8px; display: flex; flex-wrap: wrap; gap: 8px; }
+  nav.toc a { text-decoration: none; font-size: 13px; font-weight: 700; padding: 7px 12px; border-radius: 999px;
+    background: var(--surface); border: 1px solid var(--line); color: var(--muted); }
+  nav.toc a:hover { color: var(--text); border-color: var(--lime-deep); }
+
+  section { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 28px; margin-top: 16px; scroll-margin-top: 16px; }
+  h2 { display: flex; align-items: center; gap: 12px; font-size: 21px; letter-spacing: -.3px; margin: 0 0 14px; }
+  h2 .n { flex: none; width: 32px; height: 32px; border-radius: 10px; background: var(--lime); color: var(--on);
+    display: grid; place-items: center; font-size: 14px; font-weight: 800; }
+  h3 { font-size: 16px; margin: 20px 0 6px; }
+  p { margin: 0 0 12px; }
+  p:last-child { margin-bottom: 0; }
+  .muted { color: var(--muted); }
+
+  .apps { list-style: none; padding: 0; margin: 4px 0 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .app { display: flex; align-items: center; gap: 12px; padding: 12px; border-radius: 16px; background: var(--soft);
+    border-left: 4px solid var(--c); }
+  .app img { border-radius: 12px; flex: none; }
+  .app div { min-width: 0; flex: 1; }
+  .app strong { display: block; font-size: 14.5px; line-height: 1.3; }
+  .app code { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .tag { font-size: 11px; font-weight: 800; padding: 3px 8px; border-radius: 999px; background: var(--surface); color: var(--muted); border: 1px solid var(--line); }
+
+  .table { border: 1px solid var(--line); border-radius: 16px; overflow: hidden; }
+  .row { display: grid; grid-template-columns: 1.15fr 1.25fr 1fr; gap: 14px; padding: 14px 16px; border-top: 1px solid var(--line); font-size: 14.5px; }
+  .row:first-child { border-top: 0; }
+  .row.head { background: var(--soft); font-size: 12px; font-weight: 800; letter-spacing: .6px; text-transform: uppercase; color: var(--muted); }
+  .row small { display: block; color: var(--muted); font-size: 13px; }
+  .pill { display: inline-block; font-size: 12.5px; font-weight: 700; padding: 3px 10px; border-radius: 999px; }
+  .pill.local { background: var(--ok-soft); color: var(--ok); }
+  .pill.out { background: var(--soft); color: var(--text); border: 1px solid var(--line); }
+
+  ul.list { padding: 0; margin: 0; list-style: none; }
+  ul.list li { position: relative; padding-left: 26px; margin: 8px 0; }
+  ul.list li::before { content: ""; position: absolute; left: 4px; top: 9px; width: 10px; height: 10px; border-radius: 3px; background: var(--lime); box-shadow: 0 0 0 1px var(--lime-deep) inset; }
+  .never { margin-top: 16px; padding: 14px 16px; border-radius: 16px; background: var(--ink); color: #E2E8F0; font-size: 14.5px; }
+  .never strong { color: var(--glow); }
+
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .box { background: var(--soft); border-radius: 16px; padding: 16px; }
+  .box strong { display: block; margin-bottom: 4px; }
+  .rights { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 12px 0; }
+  .rights div { background: var(--soft); border-radius: 12px; padding: 10px 12px; font-size: 13.5px; }
+  .rights strong { display: block; font-size: 14px; }
+
+  .contact { margin-top: 16px; background: var(--ink); color: #fff; border-radius: var(--radius); padding: 32px 28px;
+    position: relative; overflow: hidden; }
+  .contact::after { content: ""; position: absolute; right: -60px; bottom: -90px; width: 220px; height: 220px; border-radius: 50%;
+    border: 40px solid var(--glow); opacity: .25; }
+  .contact h2 { color: #fff; }
+  .contact p { color: #B9C2D6; }
+  .btn { display: inline-block; margin-top: 8px; background: var(--glow); color: var(--ink); font-weight: 800;
+    text-decoration: none; padding: 13px 20px; border-radius: 14px; }
+  footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 28px; }
+
+  @media (max-width: 720px) {
+    .glance, .apps, .grid2 { grid-template-columns: 1fr; }
+    .glance div { display: grid; grid-template-columns: 40px 1fr; column-gap: 14px; padding: 16px; }
+    .glance b { grid-row: span 2; margin: 0; }
+    .rights { grid-template-columns: 1fr 1fr; }
+    .row { grid-template-columns: 1fr; gap: 6px; }
+    .row.head { display: none; }
+    section { padding: 22px 18px; }
+    .hero { padding: 48px 20px 110px; }
+  }
+  .apps { grid-template-columns: 1fr; }
+  .hero { background: linear-gradient(160deg, var(--ink) 0%, var(--ink-2) 100%); }
+  :root { --ink: #0B1B4D; --ink-2: #1E3A8A; --lime: #2563EB; --lime-deep: #2563EB; --on: #FFFFFF; --glow: #93C5FD; --bg: #F2F4F8; --soft: #EFF6FF; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #0B0F17; --soft: #161C28; --lime-deep: #93C5FD; } }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="hero-in">
+    <div class="brand"><b>O</b> OfBuilder</div>
+    <span class="chip">PRIVACY POLICY</span>
+    <h1>Your cases stay on your phone.</h1>
+    <p class="lead">Case Tracker checks the status of your USCIS cases. <strong>No account, no sign-in, no ads and no tracking.</strong> Your saved cases are kept on your device. To check a case, the receipt number goes through our server to USCIS; we keep only a scrambled copy of it, for two days.</p>
+    <div class="meta"><span class="dots" aria-hidden="true"><i style="background:#2563EB"></i></span><span>Case Tracker for USCIS</span><span>Last updated: 16 December 2026</span></div>
+  </div>
+</header>
+
+<main>
+  <div class="glance">
+    <div><b aria-hidden="true">&#10003;</b><strong>No account</strong><span>Nothing to sign up for, nothing to breach.</span></div>
+    <div><b aria-hidden="true">&#8856;</b><strong>No ads, no tracking</strong><span>No analytics, no advertising ID.</span></div>
+    <div><b aria-hidden="true">&#9906;</b><strong>On your device</strong><span>Your cases, notes and history stay on your phone.</span></div>
+  </div>
+
+  <nav class="toc" aria-label="Contents"><a href="#apps">App</a><a href="#who">Who we are</a><a href="#collect">What we collect</a><a href="#permissions">Permissions</a><a href="#use">How we use it</a><a href="#third">Third parties</a><a href="#retention">Retention</a><a href="#children">Children</a><a href="#rights">Your rights</a><a href="#security">Security</a><a href="#contact">Contact</a></nav>
+
+  <section id="apps">
+    <h2><span class="n">1</span> App this policy covers</h2>
+    <ul class="apps">
+      <li class="app" style="--c:#2563EB"><div><strong>Case Tracker for USCIS</strong><code>com.ofbuilder.casetracker</code></div><span class="tag">USA</span></li>
+    </ul>
+  </section>
+
+  <section id="who">
+    <h2><span class="n">2</span> Who we are</h2>
+    <p>Case Tracker is independently developed and published by <strong>OfBuilder</strong>.</p>
+    <p>Case Tracker is not U.S. Citizenship and Immigration Services (USCIS) or any U.S. government agency. Case statuses come from USCIS, and USCIS makes every decision on your case. Nothing in the app is legal advice.</p>
+  </section>
+
+  <section id="collect">
+    <h2><span class="n">3</span> What data we collect</h2>
+    <p>We don’t ask you to create an account and we don’t run a user database. Almost everything stays on your device.</p>
+    <div class="table" role="table">
+      <div class="row head" role="row"><span>Data</span><span>Why</span><span>Where it is kept</span></div>
+      <div class="row" role="row">
+        <span><strong>Your cases</strong><small>Receipt numbers, the names you give them, status history, settings</small></span>
+        <span>Show your cases and how they change</span>
+        <span><span class="pill local">On your device only</span></span>
+      </div>
+      <div class="row" role="row">
+        <span><strong>A photo of your notice</strong><small>Optional, from your camera</small></span>
+        <span>Read the receipt number so you don’t have to type it</span>
+        <span><span class="pill local">On your device only</span><small>The text is read on your phone. The app does not save or send the photo.</small></span>
+      </div>
+      <div class="row" role="row">
+        <span><strong>Receipt number</strong><small>When you check a case</small></span>
+        <span>Ask USCIS for your case status</span>
+        <span><span class="pill out">Our server, then USCIS</span><small>We store only a one-way hash of the number, with the status USCIS returned, for up to 2 days so repeat checks are fast.</small></span>
+      </div>
+      <div class="row" role="row">
+        <span><strong>Network address</strong><small>When you check a case</small></span>
+        <span>Limit how many checks one connection can make per hour</span>
+        <span><span class="pill out">Our server</span><small>Stored only as a one-way hash, for up to 1 day.</small></span>
+      </div>
+      <div class="row" role="row">
+        <span><strong>Purchase record</strong><small>A Google Play purchase token and an anonymous, random app ID</small></span>
+        <span>Grant and restore Pro. No name, email or account.</span>
+        <span><span class="pill out">Google Play and RevenueCat</span></span>
+      </div>
+      <div class="row" role="row">
+        <span><strong>Problem reports</strong><small>Optional</small></span>
+        <span>Help us fix a problem you tell us about</span>
+        <span><span class="pill local">Your email app</span><small>The draft includes the app version, phone model and Android version. You see it before you send.</small></span>
+      </div>
+    </div>
+    <p class="never">We <strong>never</strong> collect your name, email address, A-number, date of birth, location, contacts, advertising ID or microphone. We run no analytics or usage tracking.</p>
+  </section>
+
+  <section id="permissions">
+    <h2><span class="n">4</span> Phone permissions</h2>
+    <p>Each permission is asked for only when you use the feature that needs it. You can turn any of them off in your phone’s settings.</p>
+    <ul class="list">
+      <li><strong>Camera</strong>: take a picture of your USCIS notice to read its receipt number.</li>
+      <li><strong>Notifications</strong>: alert you about your cases. You can say no and still check cases yourself.</li>
+      <li><strong>Internet</strong>: check your case with USCIS, check your purchase and load the short list of our other apps.</li>
+    </ul>
+  </section>
+
+  <section id="use">
+    <h2><span class="n">5</span> How we use your data</h2>
+    <ul class="list">
+      <li>Check your case status with USCIS when you ask, and explain what it means, on your device</li>
+      <li>Grant and restore your Pro purchase</li>
+      <li>Show a short list of our own other apps. The app downloads this list; nothing about you is sent. We never show ads from other companies.</li>
+      <li>Ask Google Play to show its rating prompt after you finish a task. Google decides whether it appears.</li>
+    </ul>
+    <p style="margin-top:12px">We do <strong>not</strong> sell, rent or share your data with advertisers or anyone else for marketing.</p>
+  </section>
+
+  <section id="third">
+    <h2><span class="n">6</span> Third-party services</h2>
+    <div class="grid2">
+      <div class="box"><strong>Google Play</strong>App distribution, payments and the rating prompt. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Privacy policy</a></div>
+      <div class="box"><strong>RevenueCat</strong>Manages and restores your Pro purchase with an anonymous, random app ID. <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">Privacy policy</a></div>
+      <div class="box"><strong>Supabase</strong>Hosts our server: the case status check (a hashed receipt number and a hashed network address, as above) and the list of our other apps. <a href="https://supabase.com/privacy" target="_blank" rel="noopener">Privacy policy</a></div>
+      <div class="box"><strong>USCIS</strong>Our server sends your receipt number to the USCIS case status service and returns the answer. Nothing else about you is sent. <a href="https://www.uscis.gov/website-policies/privacy-and-legal-disclaimers" target="_blank" rel="noopener">Privacy policy</a></div>
+      <div class="box"><strong>Google ML Kit</strong>Reads the receipt number from a photo of your notice on your phone. The photo never leaves the device; ML Kit may send Google anonymous performance and usage figures. <a href="https://developers.google.com/ml-kit/terms" target="_blank" rel="noopener">Privacy policy</a></div>
+    </div>
+  </section>
+
+  <section id="retention">
+    <h2><span class="n">7</span> Data retention</h2>
+    <p>Data on your device stays until you delete it in the app, clear the app’s data or uninstall the app. There is no cloud copy to delete.</p>
+    <p>Our server keeps a hashed receipt number with its last USCIS status for up to 2 days, and a hashed network address for up to 1 day. Neither can be turned back into the original.</p>
+    <p>Google Play and RevenueCat keep your purchase record for as long as needed to restore purchases and handle refunds, under their own policies.</p>
+  </section>
+
+  <section id="children">
+    <h2><span class="n">8</span> Children’s privacy</h2>
+    <p>Case Tracker is for adults with a U.S. immigration case, and for people helping them. It is not directed at children under 13.</p>
+    <p>Because we don’t collect names, emails or accounts, we don’t knowingly hold personal data about anyone. If you think a child’s data has reached us, contact us and we will delete it.</p>
+  </section>
+
+  <section id="rights">
+    <h2><span class="n">9</span> Your rights</h2>
+    <p>Your data lives on your device, so you already control it: you can see it in the app and erase it by deleting it, clearing app data or uninstalling. For the little data held elsewhere (purchase records and the hashed case checks on our server):</p>
+    <h3>UK and EU (UK GDPR and GDPR)</h3>
+    <div class="rights">
+      <div><strong>Access</strong>Get a copy of your data</div>
+      <div><strong>Rectification</strong>Correct inaccurate data</div>
+      <div><strong>Erasure</strong>Have your data deleted</div>
+      <div><strong>Portability</strong>Get it in a readable format</div>
+      <div><strong>Restriction</strong>Limit how we use it</div>
+      <div><strong>Objection</strong>Object to our processing</div>
+    </div>
+    <h3>United States</h3>
+    <p>If you live in a state with a consumer privacy law (for example California), you can ask what personal information we hold and ask us to delete it, and we will not treat you differently for doing so. We do not sell personal information or share it for advertising.</p>
+    <p>To use any of these rights, email <a href="mailto:ofbuilder.apps@gmail.com">ofbuilder.apps@gmail.com</a>. We reply within 30 days.</p>
+  </section>
+
+  <section id="security">
+    <h2><span class="n">10</span> Security</h2>
+    <p>Every network request the app makes (checking your purchase, checking a case with USCIS, loading our app list) uses encrypted HTTPS. We hold no user database, so there is no account to breach. We never see your payment card; Google Play handles all payments.</p>
+  </section>
+
+  <section id="changes">
+    <h2><span class="n">11</span> Changes to this policy</h2>
+    <p>If we change this policy, the new version will appear on this page with a new date. Continuing to use the app after a change means you accept the updated policy.</p>
+  </section>
+
+  <div class="contact" id="contact">
+    <h2>Questions or data requests?</h2>
+    <p>We’re happy to help with anything about your privacy.</p>
+    <a class="btn" href="mailto:ofbuilder.apps@gmail.com">ofbuilder.apps@gmail.com</a>
+  </div>
+
+  <footer>© 2026 OfBuilder · All rights reserved</footer>
+</main>
+</body>
+</html>
