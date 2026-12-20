@@ -138,8 +138,8 @@
     <div class="brand"><b>O</b> OfBuilder</div>
     <span class="chip">PRIVACY POLICY</span>
     <h1>Your messages stay on your phone.</h1>
-    <p class="lead">Text to PDF turns your text messages into a PDF, HTML or CSV file. <strong>No account, no sign-in, no ads and no tracking.</strong> Your messages and contacts are read on your phone and never uploaded. Only a purchase record leaves your device if you buy Pro.</p>
-    <div class="meta"><span class="dots" aria-hidden="true"><i style="background:#0F766E"></i></span><span>Text Messages to PDF Export</span><span>Last updated: 16 December 2026</span></div>
+    <p class="lead">Text to PDF turns your text messages into a PDF, HTML, CSV or TXT file. <strong>No account, no sign-in, no ads and no tracking.</strong> Your messages and contacts are read on your phone and never uploaded. Only a purchase record leaves your device if you buy Pro.</p>
+    <div class="meta"><span class="dots" aria-hidden="true"><i style="background:#0F766E"></i></span><span>Text Messages to PDF Export</span><span>Last updated: 20 December 2026</span></div>
   </div>
 </header>
 
@@ -186,14 +186,24 @@
         <span><span class="pill local">On your device only</span></span>
       </div>
       <div class="row" role="row">
-        <span><strong>Exports</strong><small>PDF, HTML and CSV files, and the list of past exports</small></span>
+        <span><strong>Exports</strong><small>PDF, HTML, CSV and TXT files, and the list of past exports</small></span>
         <span>Keep, print or send your conversation</span>
-        <span><span class="pill local">Saved or sent by you</span><small>They go only where you choose. They contain your private conversations: keep them safe.</small></span>
+        <span><span class="pill local">Saved or sent by you</span><small>Saved on your phone (usually in Downloads) and sent only where you choose. You can hide phone numbers in an export. They contain your private conversations: keep them safe.</small></span>
       </div>
       <div class="row" role="row">
-        <span><strong>Message backups</strong><small>Optional nightly backup</small></span>
+        <span><strong>Message backups</strong><small>Optional: a backup you make by hand, or a nightly backup (Pro). Photos, videos and voice notes only if you turn that on</small></span>
         <span>Let you restore texts after a problem</span>
-        <span><span class="pill local">In the app’s private folder</span><small>The last 3 nightly copies are kept on your phone.</small></span>
+        <span><span class="pill local">In the app’s private folder</span><small>The last 5 backups made by hand and the last 3 nightly ones are kept on your phone. A backup is copied elsewhere, for example to your Google Drive, only when you choose to.</small></span>
+      </div>
+      <div class="row" role="row">
+        <span><strong>Temporary copies</strong><small>Picture messages, shared files, WhatsApp media and email attachments the app is working on</small></span>
+        <span>Build an export or attach it to an email</span>
+        <span><span class="pill local">In the app’s private folder</span><small>Deleted when you next open the app once they are more than a day old.</small></span>
+      </div>
+      <div class="row" role="row">
+        <span><strong>Settings</strong><small>Your export choices, the app lock on or off, backup options</small></span>
+        <span>Remember your choices</span>
+        <span><span class="pill local">On your device only</span></span>
       </div>
       <div class="row" role="row">
         <span><strong>Purchase record</strong><small>A Google Play purchase token and an anonymous, random app ID</small></span>
@@ -203,7 +213,7 @@
       <div class="row" role="row">
         <span><strong>Problem reports</strong><small>Optional</small></span>
         <span>Help us fix a problem you tell us about</span>
-        <span><span class="pill local">Your email app</span><small>The draft includes the app version, phone model and Android version. You see it before you send.</small></span>
+        <span><span class="pill local">Your email app</span><small>The draft includes the app version, phone model, Android version and app language. You see it before you send.</small></span>
       </div>
     </div>
     <p class="never">We <strong>never</strong> collect your name, email address, location, advertising ID or microphone, and we never receive your messages, contacts or exports. We run no analytics or usage tracking.</p>
@@ -217,6 +227,8 @@
       <li><strong>Default SMS app, for a restore only</strong>: Android lets only the default SMS app write messages back into your inbox. When you restore a backup, the app asks to become the default for a moment and hands the role back to your usual app when the restore is done.</li>
       <li><strong>Contacts</strong>: show a contact’s name instead of a phone number in your export.</li>
       <li><strong>Files</strong>: open a WhatsApp chat export you choose, and save your exports.</li>
+      <li><strong>Notifications</strong>: show progress when a big PDF is being made and tell you when it is ready. The notice never shows the text of your messages.</li>
+      <li><strong>Screen lock</strong> (optional): if you turn on the app lock, Android checks your fingerprint or PIN. The app only learns yes or no.</li>
       <li><strong>Internet</strong>: check your purchase and load the short list of our other apps.</li>
     </ul>
   </section>
@@ -224,8 +236,10 @@
   <section id="use">
     <h2><span class="n">5</span> How we use your data</h2>
     <ul class="list">
-      <li>Build your PDF, HTML or CSV export on your device</li>
-      <li>Back up and restore your texts on your device, only if you turn it on</li>
+      <li>Build your PDF, HTML, CSV or TXT export on your device</li>
+      <li>Back up your texts on your device when you ask, or every night if you turn that on (Pro), and restore them. Backing up by hand and restoring are free.</li>
+      <li>Hide phone numbers in an export if you choose</li>
+      <li>Lock the app behind your phone’s fingerprint or PIN if you turn the app lock on</li>
       <li>Grant and restore your Pro purchase</li>
       <li>Show a short list of our own other apps. The app downloads this list; nothing about you is sent. We never show ads from other companies.</li>
       <li>Ask Google Play to show its rating prompt after you finish a task. Google decides whether it appears.</li>
@@ -244,7 +258,7 @@
 
   <section id="retention">
     <h2><span class="n">7</span> Data retention</h2>
-    <p>Data on your device stays until you delete it in the app, clear the app’s data or uninstall the app. There is no cloud copy to delete.</p>
+    <p>Data on your device stays until you delete it in the app, clear the app’s data or uninstall the app. There is no cloud copy to delete: Text to PDF turns off Android’s automatic cloud backup for its data. Exports and backups you saved or sent elsewhere stay where you put them.</p>
     
     <p>Google Play and RevenueCat keep your purchase record for as long as needed to restore purchases and handle refunds, under their own policies.</p>
   </section>

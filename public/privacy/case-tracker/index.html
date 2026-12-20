@@ -138,8 +138,8 @@
     <div class="brand"><b>O</b> OfBuilder</div>
     <span class="chip">PRIVACY POLICY</span>
     <h1>Your cases stay on your phone.</h1>
-    <p class="lead">Case Tracker checks the status of your USCIS cases. <strong>No account, no sign-in, no ads and no tracking.</strong> Your saved cases are kept on your device. To check a case, the receipt number goes through our server to USCIS; we keep only a scrambled copy of it, for two days.</p>
-    <div class="meta"><span class="dots" aria-hidden="true"><i style="background:#2563EB"></i></span><span>Case Tracker for USCIS</span><span>Last updated: 16 December 2026</span></div>
+    <p class="lead">Case Tracker checks the status of your USCIS cases. <strong>No account, no sign-in, no ads and no tracking.</strong> Your saved cases are kept on your device. To check a case, the receipt number goes through our server to USCIS; our server keeps the answer USCIS gave, with that receipt number, for up to two days.</p>
+    <div class="meta"><span class="dots" aria-hidden="true"><i style="background:#2563EB"></i></span><span>Case Tracker for USCIS</span><span>Last updated: 20 December 2026</span></div>
   </div>
 </header>
 
@@ -147,7 +147,7 @@
   <div class="glance">
     <div><b aria-hidden="true">&#10003;</b><strong>No account</strong><span>Nothing to sign up for, nothing to breach.</span></div>
     <div><b aria-hidden="true">&#8856;</b><strong>No ads, no tracking</strong><span>No analytics, no advertising ID.</span></div>
-    <div><b aria-hidden="true">&#9906;</b><strong>On your device</strong><span>Your cases, notes and history stay on your phone.</span></div>
+    <div><b aria-hidden="true">&#9906;</b><strong>On your device</strong><span>Your cases and their history stay on your phone.</span></div>
   </div>
 
   <nav class="toc" aria-label="Contents"><a href="#apps">App</a><a href="#who">Who we are</a><a href="#collect">What we collect</a><a href="#permissions">Permissions</a><a href="#use">How we use it</a><a href="#third">Third parties</a><a href="#retention">Retention</a><a href="#children">Children</a><a href="#rights">Your rights</a><a href="#security">Security</a><a href="#contact">Contact</a></nav>
@@ -173,22 +173,22 @@
       <div class="row" role="row">
         <span><strong>Your cases</strong><small>Receipt numbers, the names you give them, status history, settings</small></span>
         <span>Show your cases and how they change</span>
-        <span><span class="pill local">On your device only</span></span>
+        <span><span class="pill local">On your device</span><small>Android’s own backup may include it if you turned that on for your phone.</small></span>
       </div>
       <div class="row" role="row">
         <span><strong>A photo of your notice</strong><small>Optional, from your camera</small></span>
         <span>Read the receipt number so you don’t have to type it</span>
-        <span><span class="pill local">On your device only</span><small>The text is read on your phone. The app does not save or send the photo.</small></span>
+        <span><span class="pill local">On your device only</span><small>The receipt number is found in the photo on your phone, and you check it before it is added. The app never sends the photo and does not save it with your cases.</small></span>
       </div>
       <div class="row" role="row">
-        <span><strong>Receipt number</strong><small>When you check a case</small></span>
+        <span><strong>Receipt number</strong><small>When you check a case, and for Pro cases when you open the app at most once every 20 hours</small></span>
         <span>Ask USCIS for your case status</span>
-        <span><span class="pill out">Our server, then USCIS</span><small>We store only a one-way hash of the number, with the status USCIS returned, for up to 2 days so repeat checks are fast.</small></span>
+        <span><span class="pill out">Our server, then USCIS</span><small>We keep the answer USCIS returned (the receipt number, form type, office, status and case dates) for up to 2 days so repeat checks are fast. No name or device details are stored with it.</small></span>
       </div>
       <div class="row" role="row">
         <span><strong>Network address</strong><small>When you check a case</small></span>
         <span>Limit how many checks one connection can make per hour</span>
-        <span><span class="pill out">Our server</span><small>Stored only as a one-way hash, for up to 1 day.</small></span>
+        <span><span class="pill out">Our server</span><small>Stored as a hash, not as the address itself, with a count of checks, for up to 1 day.</small></span>
       </div>
       <div class="row" role="row">
         <span><strong>Purchase record</strong><small>A Google Play purchase token and an anonymous, random app ID</small></span>
@@ -198,7 +198,7 @@
       <div class="row" role="row">
         <span><strong>Problem reports</strong><small>Optional</small></span>
         <span>Help us fix a problem you tell us about</span>
-        <span><span class="pill local">Your email app</span><small>The draft includes the app version, phone model and Android version. You see it before you send.</small></span>
+        <span><span class="pill local">Your email app</span><small>The draft includes the app version, phone model, Android version and app language. You see it before you send.</small></span>
       </div>
     </div>
     <p class="never">We <strong>never</strong> collect your name, email address, A-number, date of birth, location, contacts, advertising ID or microphone. We run no analytics or usage tracking.</p>
@@ -208,7 +208,7 @@
     <h2><span class="n">4</span> Phone permissions</h2>
     <p>Each permission is asked for only when you use the feature that needs it. You can turn any of them off in your phone’s settings.</p>
     <ul class="list">
-      <li><strong>Camera</strong>: take a picture of your USCIS notice to read its receipt number.</li>
+      <li><strong>Camera</strong>: take a picture of your USCIS notice to read its receipt number. Android’s camera app takes the picture and hands only that picture to Case Tracker.</li>
       <li><strong>Notifications</strong>: alert you about your cases. You can say no and still check cases yourself.</li>
       <li><strong>Internet</strong>: check your case with USCIS, check your purchase and load the short list of our other apps.</li>
     </ul>
@@ -217,7 +217,8 @@
   <section id="use">
     <h2><span class="n">5</span> How we use your data</h2>
     <ul class="list">
-      <li>Check your case status with USCIS when you ask, and explain what it means, on your device</li>
+      <li>Check your case status with USCIS when you ask, and explain what it means, on your device. With Pro, your cases are also checked when you open the app, at most once every 20 hours.</li>
+      <li>Share good news if you tap Share: only the form and the number of days are shared, never your receipt number</li>
       <li>Grant and restore your Pro purchase</li>
       <li>Show a short list of our own other apps. The app downloads this list; nothing about you is sent. We never show ads from other companies.</li>
       <li>Ask Google Play to show its rating prompt after you finish a task. Google decides whether it appears.</li>
@@ -230,7 +231,7 @@
     <div class="grid2">
       <div class="box"><strong>Google Play</strong>App distribution, payments and the rating prompt. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Privacy policy</a></div>
       <div class="box"><strong>RevenueCat</strong>Manages and restores your Pro purchase with an anonymous, random app ID. <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">Privacy policy</a></div>
-      <div class="box"><strong>Supabase</strong>Hosts our server: the case status check (a hashed receipt number and a hashed network address, as above) and the list of our other apps. <a href="https://supabase.com/privacy" target="_blank" rel="noopener">Privacy policy</a></div>
+      <div class="box"><strong>Supabase</strong>Hosts our server: the case status check (the receipt number and a hashed network address, as above) and the list of our other apps. <a href="https://supabase.com/privacy" target="_blank" rel="noopener">Privacy policy</a></div>
       <div class="box"><strong>USCIS</strong>Our server sends your receipt number to the USCIS case status service and returns the answer. Nothing else about you is sent. <a href="https://www.uscis.gov/website-policies/privacy-and-legal-disclaimers" target="_blank" rel="noopener">Privacy policy</a></div>
       <div class="box"><strong>Google ML Kit</strong>Reads the receipt number from a photo of your notice on your phone. The photo never leaves the device; ML Kit may send Google anonymous performance and usage figures. <a href="https://developers.google.com/ml-kit/terms" target="_blank" rel="noopener">Privacy policy</a></div>
     </div>
@@ -238,8 +239,8 @@
 
   <section id="retention">
     <h2><span class="n">7</span> Data retention</h2>
-    <p>Data on your device stays until you delete it in the app, clear the app’s data or uninstall the app. There is no cloud copy to delete.</p>
-    <p>Our server keeps a hashed receipt number with its last USCIS status for up to 2 days, and a hashed network address for up to 1 day. Neither can be turned back into the original.</p>
+    <p>Data on your device stays until you delete it in the app, clear the app’s data or uninstall the app. If Android backup is on for your phone, Android may keep a copy in your own Google account under Google’s policy; we never see it.</p>
+    <p>Our server keeps the last USCIS answer for a receipt number for up to 2 days, and a hashed network address with its check count for up to 1 day. Then they are deleted.</p>
     <p>Google Play and RevenueCat keep your purchase record for as long as needed to restore purchases and handle refunds, under their own policies.</p>
   </section>
 

@@ -139,7 +139,7 @@
     <span class="chip">PRIVACY POLICY</span>
     <h1>Your clients stay on your phone.</h1>
     <p class="lead">BidPad makes estimates and invoices on your phone. <strong>No account, no sign-in, no ads and no tracking.</strong> Your clients, prices, photos and payments are kept on your device. Only a purchase record leaves it if you buy Pro.</p>
-    <div class="meta"><span class="dots" aria-hidden="true"><i style="background:#047857"></i></span><span>BidPad: Estimate &amp; Invoice</span><span>Last updated: 16 December 2026</span></div>
+    <div class="meta"><span class="dots" aria-hidden="true"><i style="background:#047857"></i></span><span>BidPad: Estimate &amp; Invoice</span><span>Last updated: 20 December 2026</span></div>
   </div>
 </header>
 
@@ -147,7 +147,7 @@
   <div class="glance">
     <div><b aria-hidden="true">&#10003;</b><strong>No account</strong><span>Nothing to sign up for, nothing to breach.</span></div>
     <div><b aria-hidden="true">&#8856;</b><strong>No ads, no tracking</strong><span>No analytics, no advertising ID.</span></div>
-    <div><b aria-hidden="true">&#9906;</b><strong>On your device</strong><span>Clients, jobs and payments never upload.</span></div>
+    <div><b aria-hidden="true">&#9906;</b><strong>On your device</strong><span>Clients, jobs and payments never upload to us.</span></div>
   </div>
 
   <nav class="toc" aria-label="Contents"><a href="#apps">App</a><a href="#who">Who we are</a><a href="#collect">What we collect</a><a href="#permissions">Permissions</a><a href="#use">How we use it</a><a href="#third">Third parties</a><a href="#retention">Retention</a><a href="#children">Children</a><a href="#rights">Your rights</a><a href="#security">Security</a><a href="#contact">Contact</a></nav>
@@ -171,9 +171,9 @@
     <div class="table" role="table">
       <div class="row head" role="row"><span>Data</span><span>Why</span><span>Where it is kept</span></div>
       <div class="row" role="row">
-        <span><strong>Your work</strong><small>Estimates, invoices, change orders, payments, price list, business details, settings</small></span>
+        <span><strong>Your work</strong><small>Estimates, invoices, change orders, payments, price list, saved kits, business details and payment handles (Zelle, Cash App, Venmo), settings</small></span>
         <span>Make and track your documents</span>
-        <span><span class="pill local">On your device only</span></span>
+        <span><span class="pill local">On your device</span><small>Android’s own backup may include it if you turned that on for your phone.</small></span>
       </div>
       <div class="row" role="row">
         <span><strong>Client details you type</strong><small>Names, phone numbers, email and job addresses, client signatures drawn on your screen</small></span>
@@ -183,12 +183,17 @@
       <div class="row" role="row">
         <span><strong>Photos and logo</strong><small>Job photos and your business logo, picked from your gallery</small></span>
         <span>Show them on the job and in the PDF</span>
-        <span><span class="pill local">On your device only</span></span>
+        <span><span class="pill local">On your device</span><small>Job photos you add go into the estimate or invoice PDF you send.</small></span>
       </div>
       <div class="row" role="row">
         <span><strong>PDFs and exports</strong><small>Estimates, invoices, receipts, the payments CSV</small></span>
         <span>Send to your client or accountant</span>
         <span><span class="pill local">Sent by you</span><small>They go only where you choose to share them.</small></span>
+      </div>
+      <div class="row" role="row">
+        <span><strong>Backups and files you open</strong><small>A backup file with all your documents, clients and photos; a price list CSV you import</small></span>
+        <span>Move to a new phone or bring in your prices</span>
+        <span><span class="pill local">Saved or opened by you</span><small>A backup is saved only where you pick, and holds your clients’ details: keep it safe.</small></span>
       </div>
       <div class="row" role="row">
         <span><strong>Purchase record</strong><small>A Google Play purchase token and an anonymous, random app ID</small></span>
@@ -198,7 +203,7 @@
       <div class="row" role="row">
         <span><strong>Problem reports</strong><small>Optional</small></span>
         <span>Help us fix a problem you tell us about</span>
-        <span><span class="pill local">Your email app</span><small>The draft includes the app version, phone model and Android version. You see it before you send.</small></span>
+        <span><span class="pill local">Your email app</span><small>The draft includes the app version, phone model, Android version and app language. You see it before you send.</small></span>
       </div>
     </div>
     <p class="never">We <strong>never</strong> collect your name, email address, location, contacts, advertising ID or microphone. We run no analytics or usage tracking.</p>
@@ -209,6 +214,11 @@
     <p>Each permission is asked for only when you use the feature that needs it. You can turn any of them off in your phone’s settings.</p>
     <ul class="list">
       <li><strong>Photos</strong>: pick job photos and your logo from your gallery. Android’s photo picker shares only the photos you choose.</li>
+      <li><strong>Notifications</strong>: remind you about an unpaid invoice. They are planned on your phone; nothing is sent to us or to your client.</li>
+      <li><strong>Contacts</strong>: no permission is asked. If you tap “From contacts”, Android’s own picker gives the app only the name and number you choose, and they stay on your phone.</li>
+      <li><strong>Start after restart</strong>: put planned reminders back after the phone restarts.</li>
+      <li><strong>Files</strong>: save or open a backup, or import a price list. Android’s own file picker shares only the file you choose.</li>
+      <li><strong>Clipboard</strong>: when you add a line item, the app looks at what you copied for a FrameMath measurement it can fill in. This happens on your phone, and nothing is kept unless you use it.</li>
       <li><strong>Internet</strong>: check your purchase and load the short list of our other apps.</li>
     </ul>
   </section>
@@ -235,7 +245,7 @@
 
   <section id="retention">
     <h2><span class="n">7</span> Data retention</h2>
-    <p>Data on your device stays until you delete it in the app, clear the app’s data or uninstall the app. There is no cloud copy to delete.</p>
+    <p>Data on your device stays until you delete it in the app, clear the app’s data or uninstall the app. If Android backup is on for your phone, Android may keep a copy in your own Google account under Google’s policy; we never see it. PDFs and backup files you saved or sent stay where you put them.</p>
     
     <p>Google Play and RevenueCat keep your purchase record for as long as needed to restore purchases and handle refunds, under their own policies.</p>
   </section>

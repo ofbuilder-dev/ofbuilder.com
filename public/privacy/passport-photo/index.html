@@ -139,7 +139,7 @@
     <span class="chip">PRIVACY POLICY</span>
     <h1>Your photos stay on your phone.</h1>
     <p class="lead">Passport Photo makes passport and visa photos. <strong>No account, no sign-in, no ads and no tracking.</strong> Your photo is checked, cropped and given a plain background on your phone, and is never uploaded. Only a purchase record leaves your device if you buy Pro.</p>
-    <div class="meta"><span class="dots" aria-hidden="true"><i style="background:#4F46E5"></i></span><span>Passport Photo: Visa &amp; ID 2x2</span><span>Last updated: 16 December 2026</span></div>
+    <div class="meta"><span class="dots" aria-hidden="true"><i style="background:#4F46E5"></i></span><span>Passport Photo: Visa &amp; ID 2x2</span><span>Last updated: 20 December 2026</span></div>
   </div>
 </header>
 
@@ -147,7 +147,7 @@
   <div class="glance">
     <div><b aria-hidden="true">&#10003;</b><strong>No account</strong><span>Nothing to sign up for, nothing to breach.</span></div>
     <div><b aria-hidden="true">&#8856;</b><strong>No ads, no tracking</strong><span>No analytics, no advertising ID.</span></div>
-    <div><b aria-hidden="true">&#9906;</b><strong>On your device</strong><span>Your face and photos never upload.</span></div>
+    <div><b aria-hidden="true">&#9906;</b><strong>On your device</strong><span>Your face and photos never upload to us.</span></div>
   </div>
 
   <nav class="toc" aria-label="Contents"><a href="#apps">App</a><a href="#who">Who we are</a><a href="#collect">What we collect</a><a href="#permissions">Permissions</a><a href="#use">How we use it</a><a href="#third">Third parties</a><a href="#retention">Retention</a><a href="#children">Children</a><a href="#rights">Your rights</a><a href="#security">Security</a><a href="#contact">Contact</a></nav>
@@ -176,12 +176,27 @@
         <span><span class="pill local">On your device only</span><small>The face and background are found on your phone. We never receive your photos.</small></span>
       </div>
       <div class="row" role="row">
-        <span><strong>Saved photos</strong><small>The finished photo, the print sheet, and the name you give it (“whose photo”)</small></span>
-        <span>Keep and print your photos</span>
-        <span><span class="pill local">On your device</span><small>Also saved to a “Passport Photo” album in your gallery. The original is saved there only if you turn that on.</small></span>
+        <span><strong>Your unfinished photo</strong><small>A copy of the photo you are working on, with its crop, background and edge-brush edits</small></span>
+        <span>Let you come back to it later</span>
+        <span><span class="pill local">On your device only</span><small>Kept until you save it, discard it or start another one. It is left out of Android’s cloud backup.</small></span>
       </div>
       <div class="row" role="row">
-        <span><strong>Settings</strong><small>Your document type, print options</small></span>
+        <span><strong>Saved photos</strong><small>The finished photo, the print sheet, and the name you give it (“whose photo”)</small></span>
+        <span>Keep and print your photos</span>
+        <span><span class="pill local">On your device</span><small>Also saved to a “Passport Photo” album in your gallery. The original is saved there only if you turn that on. Android’s own backup may include saved photos if you turned that on for your phone.</small></span>
+      </div>
+      <div class="row" role="row">
+        <span><strong>Photos you clean</strong><small>Optional: photos you pick in the metadata cleaner</small></span>
+        <span>Remove the location and camera details from a copy</span>
+        <span><span class="pill local">On your device only</span><small>The app reads the hidden details on your phone to show what was there, then saves a clean copy to your gallery. The details are never sent anywhere.</small></span>
+      </div>
+      <div class="row" role="row">
+        <span><strong>Print sheets</strong><small>The PDF sheet of photos to print</small></span>
+        <span>Print your photos or send them to a print shop</span>
+        <span><span class="pill local">Saved or sent by you</span><small>It goes only to the printer or print service you pick in Android’s print screen, or where you share it.</small></span>
+      </div>
+      <div class="row" role="row">
+        <span><strong>Settings</strong><small>Your document type, print options, voice coaching, theme</small></span>
         <span>Remember your choices</span>
         <span><span class="pill local">On your device only</span></span>
       </div>
@@ -193,7 +208,7 @@
       <div class="row" role="row">
         <span><strong>Problem reports</strong><small>Optional</small></span>
         <span>Help us fix a problem you tell us about</span>
-        <span><span class="pill local">Your email app</span><small>The draft includes the app version, phone model and Android version. You see it before you send.</small></span>
+        <span><span class="pill local">Your email app</span><small>The draft includes the app version, phone model, Android version and app language. You see it before you send.</small></span>
       </div>
     </div>
     <p class="never">We <strong>never</strong> collect your name, email address, location, contacts, advertising ID or microphone, and we never receive or store your face, your photos or any face data. We run no analytics or usage tracking.</p>
@@ -203,8 +218,8 @@
     <h2><span class="n">4</span> Phone permissions</h2>
     <p>Each permission is asked for only when you use the feature that needs it. You can turn any of them off in your phone’s settings.</p>
     <ul class="list">
-      <li><strong>Camera</strong>: take your passport photo.</li>
-      <li><strong>Photos</strong>: pick a photo from your gallery, and save finished photos to your gallery.</li>
+      <li><strong>Camera</strong>: take your passport photo. While the camera is open, the picture is checked on your phone to coach you (for example “move closer”); nothing is recorded or sent, and the camera never records sound.</li>
+      <li><strong>Photos</strong>: pick a photo from your gallery, and save finished and cleaned photos to your gallery. Android’s photo picker shares only the photos you choose.</li>
       <li><strong>Internet</strong>: check your purchase and load the short list of our other apps.</li>
     </ul>
   </section>
@@ -213,6 +228,8 @@
     <h2><span class="n">5</span> How we use your data</h2>
     <ul class="list">
       <li>Check, crop and clean up your photo on your device, and save it where you can print it</li>
+      <li>Read short hints out loud while you take a photo, with your phone’s own text-to-speech voice. Only the hint text goes to that voice, never your photo. You can turn voice coaching off in Settings.</li>
+      <li>Remove location and camera details from photos you pick in the metadata cleaner, on your device</li>
       <li>Grant and restore your Pro purchase</li>
       <li>Show a short list of our own other apps. The app downloads this list; nothing about you is sent. We never show ads from other companies.</li>
       <li>Ask Google Play to show its rating prompt after you finish a task. Google decides whether it appears.</li>
@@ -226,13 +243,13 @@
       <div class="box"><strong>Google Play</strong>App distribution, payments and the rating prompt. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Privacy policy</a></div>
       <div class="box"><strong>RevenueCat</strong>Manages and restores your Pro purchase with an anonymous, random app ID. <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">Privacy policy</a></div>
       <div class="box"><strong>Supabase</strong>Hosts the short list of our other apps that the app downloads. Nothing about you is sent. <a href="https://supabase.com/privacy" target="_blank" rel="noopener">Privacy policy</a></div>
-      <div class="box"><strong>Google ML Kit</strong>Finds the face and the background in your photo on your phone. Your photos never leave the device; ML Kit may send Google anonymous performance and usage figures. <a href="https://developers.google.com/ml-kit/terms" target="_blank" rel="noopener">Privacy policy</a></div>
+      <div class="box"><strong>Google ML Kit</strong>Finds the face and the background in your photo on your phone, and checks the camera view while you take a photo. Your photos never leave the device; ML Kit may send Google anonymous performance and usage figures. <a href="https://developers.google.com/ml-kit/terms" target="_blank" rel="noopener">Privacy policy</a></div>
     </div>
   </section>
 
   <section id="retention">
     <h2><span class="n">7</span> Data retention</h2>
-    <p>Data on your device stays until you delete it in the app, clear the app’s data or uninstall the app. There is no cloud copy to delete.</p>
+    <p>Data on your device stays until you delete it in the app, clear the app’s data or uninstall the app. If Android backup is on for your phone, Android may keep a copy of your saved photos and settings in your own Google account under Google’s policy; we never see it. Your unfinished photo is never in that backup. Photos in your gallery and files you shared stay where you put them.</p>
     
     <p>Google Play and RevenueCat keep your purchase record for as long as needed to restore purchases and handle refunds, under their own policies.</p>
   </section>
