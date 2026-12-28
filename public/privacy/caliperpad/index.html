@@ -138,8 +138,8 @@
     <div class="brand"><b>O</b> OfBuilder</div>
     <span class="chip">PRIVACY POLICY</span>
     <h1>Your measurements stay on your phone.</h1>
-    <p class="lead">CaliperPad estimates body fat from skinfold caliper and tape measurements, for yourself or for clients you coach. <strong>No account, no sign-in, no ads and no tracking.</strong> Measurements, profiles and photos are kept on your device. Only a purchase record leaves it if you buy Pro.</p>
-    <div class="meta"><span class="dots" aria-hidden="true"><i style="background:#F0ABFC"></i></span><span>CaliperPad: Body Fat Caliper</span><span>Last updated: 20 December 2026</span></div>
+    <p class="lead">CaliperPad estimates body fat from skinfold caliper and tape measurements, for yourself or for clients you coach. <strong>No CaliperPad account, no ads and no tracking.</strong> Measurements, profiles and photos are kept on your device. Only a purchase record leaves it if you buy Pro, your data goes to your own Google account only if you turn on Google Drive backup, and your own weight and body fat go to Health Connect on your phone only if you turn that on.</p>
+    <div class="meta"><span class="dots" aria-hidden="true"><i style="background:#F0ABFC"></i></span><span>CaliperPad: Body Fat Caliper</span><span>Last updated: 24 December 2026</span></div>
   </div>
 </header>
 
@@ -188,6 +188,16 @@
         <span><span class="pill local">On your device</span><small>In the app’s own private folder.</small></span>
       </div>
       <div class="row" role="row">
+        <span><strong>Google Drive backups</strong><small>Pro, off until you connect it: the same backup file of profiles, tests, photos and settings, the newest 10 kept, and the email address of the Google account you connect</small></span>
+        <span>Keep a copy off the phone and move to a new phone</span>
+        <span><span class="pill out">Your own Google Drive</span><small>In a hidden folder only CaliperPad can open; it cannot see your other files. We never see it. The address is shown in the app and kept on your phone.</small></span>
+      </div>
+      <div class="row" role="row">
+        <span><strong>Health Connect</strong><small>Pro, off until you turn it on: the weight, body-fat result and date of tests of yourself (your own profile, never a client’s) are written; your latest weight from the last 30 days is read if you choose</small></span>
+        <span>Share your own results with other health apps, and fill in your weight</span>
+        <span><span class="pill local">On your device</span><small>Health Connect is Android’s on-phone health store. Apps you allow there can read what CaliperPad wrote. We never see it.</small></span>
+      </div>
+      <div class="row" role="row">
         <span><strong>Reminders</strong><small>A notification when a re-test is due</small></span>
         <span>Remind you to measure again</span>
         <span><span class="pill local">On your device</span><small>For a client it shows their first name, and it can appear on your lock screen.</small></span>
@@ -219,7 +229,9 @@
     <h2><span class="n">4</span> Health and body data</h2>
     <p>Body measurements, weight and body-fat results are health data. Here is how CaliperPad treats them.</p>
     <ul class="list">
-      <li><strong>Kept on your phone.</strong> Profiles, measurements, results, photos and automatic backups are stored in the app’s private storage on your device. CaliperPad has no server and sends none of this to us or anyone else.</li>
+      <li><strong>Kept on your phone.</strong> Profiles, measurements, results, photos and automatic backups are stored in the app’s private storage on your device. CaliperPad has no server and sends none of this to us. It goes to Google only through the features below that you turn on yourself.</li>
+      <li><strong>Google Drive backup (Pro, optional).</strong> When you connect Google Drive, CaliperPad saves its backup file in a hidden app folder of your own Drive (Google’s <code>drive.appdata</code> permission): once when you connect, when you tap Back up now, and once a day when you open or change the app if “Back up every day” is on. It cannot see or change any other file in your Drive. The file is not encrypted by the app; it is protected by your Google account. Sign out in the app to stop and take the permission back.</li>
+      <li><strong>Health Connect (Pro, optional).</strong> If you turn it on, CaliperPad writes the weight and body-fat percentage of each test of yourself to Health Connect on your phone, and can read your latest weight to fill in a new test. Tests of clients are never written, and nothing else is read. Health Connect asks you first, and you can take the permission back in the app or in Health Connect. CaliperPad’s use of information received from Health Connect adheres to the <a href="https://support.google.com/googleplay/android-developer/answer/9888170" target="_blank" rel="noopener">Health Connect Permissions policy</a>, including the Limited Use requirements: it is used only to show and fill in your own measurements, never for ads, never sold, and never sent to us or anyone else.</li>
       <li><strong>Not encrypted by the app.</strong> Android keeps the app’s storage private to CaliperPad, but the app adds no encryption or lock of its own. Anyone who can unlock your phone can open the app, so use a screen lock.</li>
       <li><strong>Android backup.</strong> If Android backup is on for your phone, Android may copy CaliperPad’s data, including photos and the automatic backups, to your Google account under Google’s policy. We never see it.</li>
       <li><strong>Leaves the phone only when you send it.</strong> A PDF report, share card, CSV or backup file goes only where you choose.</li>
@@ -228,7 +240,7 @@
     <h3>If you measure clients</h3>
     <p>When you record other people, you decide what to keep about them. Ask for their permission first, and give them their data or delete it when they ask: you can share a client’s report or CSV, or delete their profile and every test of them in the app.</p>
     <h3>Features planned for later versions</h3>
-    <p>The app’s design includes Health Connect (write weight and body fat, read weight; Pro), Google Drive backup into a private app folder in your own Drive (Pro), and progress photos taken with the camera. None of these is in the app yet. Each will be off until you turn it on, and this page will be updated before any of them ships. If we ever add crash reports or usage counts, they will never include names, measurements or results.</p>
+    <p>The app’s design includes progress photos taken with the camera. That is not in the app yet. Each will be off until you turn it on, and this page will be updated before any of them ships. If we ever add crash reports or usage counts, they will never include names, measurements or results.</p>
   </section>
   <section id="permissions">
     <h2><span class="n">5</span> Phone permissions</h2>
@@ -237,7 +249,9 @@
       <li><strong>Notifications</strong>: re-test reminders. Android asks you when you first set one, and you can say no.</li>
       <li><strong>Run at startup</strong>: put your reminders back after the phone restarts.</li>
       <li><strong>Files</strong>: when you pick a photo, logo, CSV or backup, or save a report, Android’s own file picker or share sheet passes only the file you choose.</li>
-      <li><strong>Internet</strong>: buy, check and restore your Pro purchase. Measuring, results, reports and backups all work offline.</li>
+      <li><strong>Internet</strong>: buy, check and restore your Pro purchase, and Google Drive backup if you connect it. Measuring, results, reports and the backups on the phone all work offline.</li>
+      <li><strong>Google account</strong>: only if you connect Google Drive. Google’s own screen asks which account to use and whether CaliperPad may use its app folder in your Drive. This is not an Android permission and you can take it back in the app or in your Google account.</li>
+      <li><strong>Health Connect</strong>: only if you turn it on (Pro): write weight, write body fat and read weight. Health Connect’s own screen asks you, and you can allow each one or none.</li>
     </ul>
   </section>
   <section id="use">
@@ -247,6 +261,8 @@
       <li>Make reports and share cards on your device when you ask</li>
       <li>Remind you when a re-test is due</li>
       <li>Grant and restore your Pro purchase</li>
+      <li>Back up to and restore from your own Google Drive, when you connect it</li>
+      <li>Write your own weight and body fat to Health Connect, and read your weight from it, when you turn that on</li>
     </ul>
     <p style="margin-top:12px">We do <strong>not</strong> sell, rent or share your data with advertisers or anyone else for marketing.</p>
   </section>
@@ -255,12 +271,14 @@
     <div class="grid2">
       <div class="box"><strong>Google Play</strong>App distribution, payments and the rating prompt. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Privacy policy</a></div>
       <div class="box"><strong>RevenueCat</strong>Manages and restores your Pro purchase with an anonymous, random app ID. <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">Privacy policy</a></div>
+      <div class="box"><strong>Health Connect</strong>Only if you turn it on (Pro): Android’s health store on your phone, run by Google. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Privacy policy</a></div>
+      <div class="box"><strong>Google Drive</strong>Only if you connect it (Pro): stores your backup file in your own Google account. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Privacy policy</a></div>
     </div>
-    <p style="margin-top:12px" class="muted">No third party receives your measurements, results or photos.</p>
+    <p style="margin-top:12px" class="muted">No third party receives your measurements, results or photos, except your own Google account when you connect Google Drive.</p>
   </section>
   <section id="retention">
     <h2><span class="n">8</span> Data retention</h2>
-    <p>Data on your device stays until you delete it in the app, clear the app’s data or uninstall the app. Deleting a profile removes that person and all their tests. “Delete all data” removes every profile, test and photo, but the automatic backup files (at most 7) stay in the app’s private folder so a mistake can be undone; clearing the app’s data or uninstalling removes them too. If Android backup is on, Android may keep a copy in your own Google account under Google’s policy; we never see it. Reports and files you saved or sent stay where you put them.</p>
+    <p>Data on your device stays until you delete it in the app, clear the app’s data or uninstall the app. Deleting a profile removes that person and all their tests. The automatic backup files keep a copy until newer ones replace them (the last 7 are kept). “Delete all data” removes every profile, test and photo, and the automatic backup files too. If Android backup is on, Android may keep a copy in your own Google account under Google’s policy; we never see it. Reports and files you saved or sent stay where you put them. Google Drive backups stay in your Drive (the newest 10) until you delete them: “Delete all data” and signing out do not remove them; delete them in Google Drive under Settings, Manage apps, CaliperPad, Delete hidden app data. What CaliperPad wrote to Health Connect stays there until you delete it in Health Connect (Data and access); deleting a test of yourself in CaliperPad while sharing is on removes it there too.</p>
     <p>Google Play and RevenueCat keep your purchase record for as long as needed to restore purchases and handle refunds, under their own policies.</p>
   </section>
   <section id="children">
@@ -270,7 +288,7 @@
   </section>
   <section id="rights">
     <h2><span class="n">10</span> Your rights</h2>
-    <p>Your data lives on your device, so you already control it: you can see it in the app, export it as CSV, and erase it by deleting it, clearing app data or uninstalling. For the little data held elsewhere (purchase records):</p>
+    <p>Your data lives on your device, so you already control it: you can see it in the app, export it as CSV, and erase it by deleting it, clearing app data or uninstalling. Google Drive backups are in your own Google account, where you can delete them. For the little data held elsewhere (purchase records):</p>
     <h3>UK and EU (UK GDPR and GDPR)</h3>
     <div class="rights">
       <div><strong>Access</strong>Get a copy of your data</div>
@@ -286,7 +304,7 @@
   </section>
   <section id="security">
     <h2><span class="n">11</span> Security</h2>
-    <p>Every network request the app makes (buying, checking and restoring your purchase) uses encrypted HTTPS. We hold no user database, so there is no account to breach. We never see your payment card; Google Play handles all payments.</p>
+    <p>Every network request the app makes (buying, checking and restoring your purchase, and Google Drive backups) uses encrypted HTTPS. We hold no user database, so there is no account to breach. We never see your payment card; Google Play handles all payments.</p>
   </section>
   <section id="changes">
     <h2><span class="n">12</span> Changes to this policy</h2>

@@ -138,8 +138,8 @@
     <div class="brand"><b>O</b> OfBuilder</div>
     <span class="chip">PRIVACY POLICY</span>
     <h1>Your checkbook stays on your phone.</h1>
-    <p class="lead">CheckPad writes and prints checks and keeps your check register. It never connects to your bank and never moves money. <strong>No account, no sign-in, no ads and no tracking.</strong> Your bank details, checks and signature are kept on your device, encrypted. Only a purchase record leaves it if you buy Pro.</p>
-    <div class="meta"><span class="dots" aria-hidden="true"><i style="background:#FDA4AF"></i></span><span>CheckPad: Check Writer &amp; Print</span><span>Last updated: 20 December 2026</span></div>
+    <p class="lead">CheckPad writes and prints checks and keeps your check register. It never connects to your bank and never moves money. <strong>No account, no sign-in, no ads and no tracking.</strong> Your bank details, checks and signature are kept on your device, encrypted. They leave it only when you print, export or share them. If you buy Pro, a purchase record is kept too.</p>
+    <div class="meta"><span class="dots" aria-hidden="true"><i style="background:#FDA4AF"></i></span><span>CheckPad: Check Writer &amp; Print</span><span>Last updated: 27 December 2026</span></div>
   </div>
 </header>
 
@@ -173,7 +173,7 @@
         <span><span class="pill local">On your device</span><small>Encrypted. See “Your bank details” below.</small></span>
       </div>
       <div class="row" role="row">
-        <span><strong>Checks, deposits and register</strong><small>Check number, payee, amount, date, memo, status (printed, void, cleared), deposits, reconcile marks</small></span>
+        <span><strong>Checks, deposits and register</strong><small>Check number, payee, amount, date, memo, status (printed, void, cleared), categories, repeating checks, which payees you mark as contractors, other money in and out, reconcile marks</small></span>
         <span>Keep your register and running balance</span>
         <span><span class="pill local">On your device</span><small>Encrypted.</small></span>
       </div>
@@ -188,7 +188,7 @@
         <span><span class="pill local">On your device</span><small>Encrypted.</small></span>
       </div>
       <div class="row" role="row">
-        <span><strong>Settings</strong><small>Printer line-up offsets, paper and check style, app lock on or off, date of your last backup</small></span>
+        <span><strong>Settings</strong><small>The printers you chose (name, network address or USB model) and their line-up, paper and check style, app lock on or off, date of your last backup</small></span>
         <span>Print in the right place and remember your choices</span>
         <span><span class="pill local">On your device</span><small>Not encrypted; holds no bank details.</small></span>
       </div>
@@ -198,12 +198,12 @@
         <span><span class="pill local">Saved or sent by you</span><small>It goes to the printer or print service you pick in Android’s print dialog, or wherever you save or share the PDF.</small></span>
       </div>
       <div class="row" role="row">
-        <span><strong>Backup files and register CSV</strong><small>An encrypted .cpbak backup file; a register CSV with dates, numbers, payees, memos, amounts and balances (Pro)</small></span>
+        <span><strong>Backup files and register CSV</strong><small>An encrypted .cpbak backup file; a register or year-report CSV with dates, numbers, payees, memos, categories and amounts (Pro)</small></span>
         <span>Move to a new phone or open your register in a spreadsheet</span>
         <span><span class="pill local">Saved or sent by you</span><small>The .cpbak file is locked with a password you choose. The CSV is plain text with no account or routing numbers.</small></span>
       </div>
       <div class="row" role="row">
-        <span><strong>Files you open</strong><small>Optional: a .cpbak file you pick to restore, or a logo image</small></span>
+        <span><strong>Files you open</strong><small>Optional: a .cpbak file you pick to restore, a CSV list of checks to write, or a logo image</small></span>
         <span>Restore your data or add a logo</span>
         <span><span class="pill local">On your device</span></span>
       </div>
@@ -225,10 +225,10 @@
     <p>CheckPad holds financial data, so here is exactly how it is kept.</p>
     <ul class="list">
       <li><strong>Encrypted on the phone.</strong> Your accounts, account and routing numbers, checks, deposits, payees, signatures and logos are stored together as one file encrypted with AES-256-GCM. The key is made on your phone and kept by Android’s secure storage, which protects it with the Android Keystore. The key never leaves the phone.</li>
-      <li><strong>Never uploaded.</strong> CheckPad has no server. It does not connect to your bank, does not move money and sends none of this data anywhere. The only network use is buying, checking and restoring Pro.</li>
+      <li><strong>Never uploaded.</strong> CheckPad has no server. It does not connect to your bank, does not move money and sends us none of this data. It uses the network for two things only: buying, checking and restoring Pro, and sending a page you print to your own printer.</li>
       <li><strong>App lock (optional).</strong> When you turn it on, CheckPad asks for your fingerprint, face or screen-lock PIN when it opens and after a minute away. Android checks it; CheckPad never sees your fingerprint, face or PIN. Without the lock, anyone who can unlock your phone can open the app.</li>
       <li><strong>Your backup file.</strong> A .cpbak backup is encrypted with a key made from the password you choose (PBKDF2 and AES-256-GCM). We can’t open it and can’t recover a lost password. Keep the file and password somewhere safe.</li>
-      <li><strong>Android backup.</strong> If Android backup is on for your phone, it may copy CheckPad’s stored data to your Google account. That copy holds only the encrypted file, not its key, so it can’t be opened on another phone. To move to a new phone, use a .cpbak backup file.</li>
+      <li><strong>Android backup.</strong> CheckPad turns Android’s own backup and phone-to-phone transfer off, so none of its data goes to your Google account. To move to a new phone, use a .cpbak backup file.</li>
     </ul>
   </section>
   <section id="permissions">
@@ -237,8 +237,10 @@
     <ul class="list">
       <li><strong>Fingerprint or face</strong>: only for app lock, if you turn it on.</li>
       <li><strong>Files</strong>: when you save a backup, CSV or PDF, or pick a logo or backup to open, Android’s own file picker passes only the file you choose.</li>
-      <li><strong>Printing</strong>: Android’s print dialog sends the check to the printer you choose.</li>
-      <li><strong>Internet</strong>: buy, check and restore your Pro purchase. Writing, printing and the register all work offline.</li>
+      <li><strong>Printing</strong>: CheckPad looks for printers on your Wi-Fi or network and on USB while the printer page is open. When you print, the page goes straight from your phone to the printer you chose, not through us or the internet. It is encrypted on the way when the printer offers that; many printers do not, so print on a network you trust. You can also print with Android’s own print window.</li>
+      <li><strong>USB</strong>: Android asks you before CheckPad may use a USB printer.</li>
+      <li><strong>Notifications</strong>: asked for only when you set a check to repeat. The reminder is made on your phone and shows no name or amount. CheckPad may start after a restart to set these reminders again.</li>
+      <li><strong>Internet</strong>: buy, check and restore your Pro purchase, and reach a printer on your own network. Writing and the register work offline.</li>
     </ul>
   </section>
   <section id="use">
@@ -257,7 +259,7 @@
       <div class="box"><strong>Google Play</strong>App distribution and payments. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Privacy policy</a></div>
       <div class="box"><strong>RevenueCat</strong>Manages and restores your Pro purchase with an anonymous, random app ID. <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">Privacy policy</a></div>
     </div>
-    <p style="margin-top:12px" class="muted">When you print, the printer or print service you choose in Android’s print dialog receives the check under its own policy. CheckPad does not choose it for you.</p>
+    <p style="margin-top:12px" class="muted">When you print, the printer, or the print service you choose in Android’s print window, receives the check under its own policy. CheckPad does not choose it for you.</p>
   </section>
   <section id="retention">
     <h2><span class="n">8</span> Data retention</h2>
@@ -287,7 +289,7 @@
   </section>
   <section id="security">
     <h2><span class="n">11</span> Security</h2>
-    <p>Your bank details are encrypted on the phone with a key that stays in the Android Keystore, and app lock adds your phone’s screen lock in front of them. Every network request the app makes (buying, checking and restoring your purchase) uses encrypted HTTPS. We hold no user database, so there is no account to breach. We never see your payment card; Google Play handles all payments.</p>
+    <p>Your bank details are encrypted on the phone with a key that stays in the Android Keystore, and app lock adds your phone’s screen lock in front of them. Every network request the app makes over the internet (buying, checking and restoring your purchase) uses encrypted HTTPS. A page you print stays on your own network or cable; see Phone permissions above. We hold no user database, so there is no account to breach. We never see your payment card; Google Play handles all payments.</p>
   </section>
   <section id="changes">
     <h2><span class="n">12</span> Changes to this policy</h2>
